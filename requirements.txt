@@ -1,0 +1,11 @@
+SpeechRecognition==3.10.0
+pyttsx3==2.90
+wikipedia==1.4.0
+PyAudio==0.2.14
+pyjokes==0.6.0
+Pillow==10.3.0
+psutil==5.9.8
+google-generativeai
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
